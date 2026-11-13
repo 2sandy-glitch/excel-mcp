@@ -1,0 +1,32 @@
+{
+  "files": {
+    "workbook_suffixes": [".xlsx", ".xlsm", ".xltx", ".xltm"],
+    "create_suffixes": [".xlsx"],
+    "max_listed": 500,
+    "lock_timeout_seconds": 30
+  },
+  "read": {
+    "page_cells": 4000,
+    "max_find_hits": 200,
+    "max_query_rows": 500,
+    "profile_top_values": 5,
+    "profile_samples": 3
+  },
+  "backups": {
+    "keep_per_file": 20
+  },
+  "calc": {
+    "binaries": ["soffice", "libreoffice"],
+    "timeout_seconds": 180,
+    "snap_dir": "snap/libreoffice/common/excel-mcp"
+  },
+  "formulas": {
+    "blocked_functions": ["WEBSERVICE", "FILTERXML", "RTD", "CALL", "REGISTER", "REGISTER.ID", "EXEC", "DDE", "DDEAUTO"],
+    "xlfn_functions": ["XLOOKUP", "XMATCH", "IFS", "SWITCH", "MAXIFS", "MINIFS", "CONCAT", "TEXTJOIN", "IFNA", "STDEV.S", "STDEV.P", "VAR.S", "VAR.P", "PERCENTILE.INC", "PERCENTILE.EXC", "QUARTILE.INC", "QUARTILE.EXC", "RANK.EQ", "RANK.AVG", "MODE.SNGL", "CEILING.MATH", "FLOOR.MATH", "DAYS", "ISOWEEKNUM", "NUMBERVALUE", "SORTBY", "UNIQUE", "SEQUENCE", "RANDARRAY", "TEXTBEFORE", "TEXTAFTER", "TEXTSPLIT", "VSTACK", "HSTACK", "TOCOL", "TOROW", "TAKE", "DROP", "CHOOSECOLS", "CHOOSEROWS"],
+    "xlws_functions": ["FILTER", "SORT"]
+  },
+  "layout": {
+    "autofit_min_width": 6,
+    "autofit_max_width": 60
+  }
+}
